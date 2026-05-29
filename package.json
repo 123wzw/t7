@@ -1,0 +1,34 @@
+{
+  "name": "ts-complexity-lint",
+  "version": "1.0.0",
+  "description": "A TypeScript CLI tool for analyzing code complexity",
+  "main": "dist/bin/cli.js",
+  "bin": {
+    "ts-complexity-lint": "dist/bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/bin/cli.js",
+    "lint": "node dist/bin/cli.js",
+    "lint:md": "node dist/bin/cli.js ./src -f markdown -o complexity-report.md",
+    "lint:json": "node dist/bin/cli.js ./src -f json -o complexity-report.json",
+    "dev": "ts-node src/bin/cli.ts"
+  },
+  "keywords": [
+    "typescript",
+    "complexity",
+    "lint",
+    "cli",
+    "cyclomatic-complexity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "typescript": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "ts-node": "^10.9.2"
+  }
+}
